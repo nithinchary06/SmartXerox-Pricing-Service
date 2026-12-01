@@ -1,7 +1,7 @@
 package com.smartxerox.pricing.dto;
 
 import com.smartxerox.pricing.enums.PaperSize;
-import com.smartxerrox.pricing.enums.PrintSides;
+import com.smartxerox.pricing.enums.PrintSides;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
