@@ -5,7 +5,7 @@ import com.smartxerox.pricing.dto.PricingProfileResponse;
 import com.smartxerox.pricing.dto.QuoteRequest;
 import com.smartxerox.pricing.dto.QuoteResponse;
 import com.smartxerox.pricing.service.PricingCalculator;
-import com.smartxerrox.pricing.service.PricingProfileService;
+import com.smartxerox.pricing.service.PricingProfileService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
