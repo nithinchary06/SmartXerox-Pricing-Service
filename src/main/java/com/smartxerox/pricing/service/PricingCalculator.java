@@ -1,10 +1,10 @@
 package com.smartxerox.pricing.service;
 
 import com.smartxerox.pricing.dto.QuoteRequest;
-import com.smartxerrox.pricing.dto.QuoteResponse;
+import com.smartxerox.pricing.dto.QuoteResponse;
 import com.smartxerox.pricing.entity.PricingProfile;
 import com.smartxerox.pricing.enums.PaperSize;
-import com.smartxerrox.pricing.enums.PrintSides;
+import com.smartxerox.pricing.enums.PrintSides;
 import org.springframework.stereotype.Service;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
