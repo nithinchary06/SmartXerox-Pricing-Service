@@ -1,7 +1,7 @@
 package com.smartxerox.pricing.dto;
 
 import com.smartxerox.pricing.enums.PaperSize;
-import com.smartxerrox.pricing.enums.PrintSides;
+import com.smartxerox.pricing.enums.PrintSides;
 import java.math.BigDecimal;
 import java.util.UUID;
 
